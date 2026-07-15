@@ -1,0 +1,96 @@
+/* Reset default margin + smooth font */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Body styling */
+body {
+    background: linear-gradient(135deg, #1f1c2c, #928dab);
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+/* Top Bar */
+.top-bar {
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(6px);
+    color: white;
+    font-size: 1.2rem;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+.score-box span:first-child {
+    font-weight: 600;
+    margin-right: 5px;
+}
+
+
+/* Title */
+h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+}
+
+/* Subtitle / Level text */
+h2 {
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+}
+
+/* Button container */
+.btn-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Each row */
+.lineOne, .lineTwo {
+    display: flex;
+    gap: 20px;
+}
+
+/* Game buttons */
+.btn {
+    width: 140px;
+    height: 140px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 0px;       /* Hide numbers */
+    transition: 0.2s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+}
+
+/* Colors */
+.green  { background: #39e75f; }
+.yellow { background: #f7e967; }
+.red    { background: #ff4c4c; }
+.pink   { background: #ff8df4; }
+
+/* Flash animation for game */
+.flash {
+    opacity: 0.4;
+    transform: scale(1.07);
+}
+
+/* Flash animation for user click */
+.userFlash {
+    opacity: 0.6;
+    transform: scale(1.1);
+}
